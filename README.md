@@ -12,7 +12,7 @@ Android 7 trở lên · ARM64 và x86_64 · Chơi ngang · Ngoại tuyến · Ti
 
 ![Gặp Serika ở bến Đảo Dừa](media/serika-ultra.png)
 
-[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad-Andr/) · [Bản chơi thử dev.6](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6)
+[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad/) · [Bản chơi thử dev.6](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6)
 
 ## Đồ họa Android dev.6
 
