@@ -5,16 +5,20 @@
 
 **Nấu một bữa cơm, nhận một chiếc bè, tự chọn hòn đảo tiếp theo.**
 
-[**⬇ Tải APK chơi thử · 102,4 MiB**](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.0.0-dev.6/A-Cooking-Dad-3D-dev6-arm64-v8a-x86_64.apk)
+[**⬇ Tải APK chơi thử · 99 MiB**](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.0.0-dev.8/A-Cooking-Dad-3D-dev8-arm64-v8a-x86_64.apk)
 
 Android 7 trở lên · ARM64 và x86_64 · Chơi ngang · Ngoại tuyến · Tiếng Việt
 </div>
 
 ![Gặp Serika ở bến Đảo Dừa](media/serika-ultra.png)
 
-[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad/) · [Bản chơi thử dev.6](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6)
+[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad/) · [Bản chơi thử dev.8](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.8)
 
-## Đồ họa Android dev.6
+## Điểm mới trong dev.8
+
+Game giảm số lần vẽ lại giao diện, bỏ qua các phần mặt biển ngoài góc nhìn và tải trước cảnh đảo từ menu. Bản cài nhẹ hơn khoảng 3,4 MiB. Nếu đã có bản cũ, hãy lưu mốc rồi chọn **Cập nhật** khi mở APK để giữ tiến trình.
+
+## Đồ họa trên Android
 
 | Tùy chỉnh đồ họa | Bến Đảo Cà Phê | Góc bếp |
 |---|---|---|
@@ -47,7 +51,7 @@ Chọn **Tạm dừng → Đồ họa → Ultra** để chơi ở độ phân gi
 <details>
 <summary>Thông tin bản thử Android và mã kiểm tra</summary>
 
-Bản debug 1.0.0-dev.6 · versionCode 6 · `com.usingbot.acookingdad.dev` · 107.358.732 byte. Ảnh chụp trên giả lập Android 11 và 15 từ các bản thử. Cảnh 3D chạy chậm trên máy ảo đã đo. Chưa xác minh tốc độ trên điện thoại thật.
+Bản thử 1.0.0-dev.8 · versionCode 8 · `com.usingbot.acookingdad.dev` · 103.786.541 byte. Ảnh chụp trên giả lập Android 11 và 15 từ các bản thử. Cảnh 3D chạy chậm trên máy ảo đã đo. Chưa xác minh tốc độ trên điện thoại thật.
 
-SHA-256 `d707508b668295b8afed8bef4b4fa4c06ab807d657b4e23adec6ba71389d6e78`
+SHA-256 `04bda3dbb000e89d6432208ee7d6d121619e9d3aef455609a116e0cb35368bb6`
 </details>
