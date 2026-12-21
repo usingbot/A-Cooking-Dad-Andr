@@ -5,18 +5,27 @@
 
 **Nấu một bữa cơm, nhận một chiếc bè, tự chọn hòn đảo tiếp theo.**
 
-[**⬇ Tải APK chơi thử · 99 MiB**](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.0.0-dev.8/A-Cooking-Dad-3D-dev8-arm64-v8a-x86_64.apk)
+[**⬇ Tải APK chơi thử · dev.27 · 110,1 MiB**](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/A-Cooking-Dad-3D-dev27-arm64-v8a-x86_64.apk)
 
 Android 7 trở lên · ARM64 và x86_64 · Chơi ngang · Ngoại tuyến · Tiếng Việt
 </div>
 
 ![Gặp Serika ở bến Đảo Dừa](media/serika-ultra.png)
 
-[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad/) · [Bản chơi thử dev.8](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.8)
+[**Xem trang tải và ảnh gameplay**](https://usingbot.github.io/A-Cooking-Dad/) · [Bản chơi thử dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27) · [Các bản trước](https://github.com/usingbot/A-Cooking-Dad-Andr/releases)
 
-## Điểm mới trong dev.8
+## Dev.27 · Bữa cơm trước chuyến biển
 
-Game giảm số lần vẽ lại giao diện, bỏ qua các phần mặt biển ngoài góc nhìn và tải trước cảnh đảo từ menu. Bản cài nhẹ hơn khoảng 3,4 MiB. Nếu đã có bản cũ, hãy lưu mốc rồi chọn **Cập nhật** khi mở APK để giữ tiến trình.
+Nhổ cà rốt ở Đảo Củ Cải, gieo lại một củ rồi kéo xô qua các luống cần tưới. Trên đường về, thử thả câu. Thẻ cá hiện giá bán tươi để bạn quyết định đem ra chợ hay mang về bếp.
+
+- **Bên bếp than**, nướng cá với cà rốt hoặc quét mật ớt. Nếu nướng cá thường, thử hun khói khi cá chín. Ăn trước chuyến đi hoặc mời bạn ở bến.
+- **Trong Thủy cung**, bạn có thể gặp lại loài vừa câu sau khi đã bán cá. Chạm mái vòm kính bên phải bếp Đảo Dừa. Ba sảnh trưng bày tổng cộng 128 loài để bạn khám phá dần.
+
+[Xem từng món giúp ích gì khi câu cá và chèo bè](https://github.com/usingbot/A-Cooking-Dad/blob/main/devlogs/DevLog-18.md)
+
+### Tiếp tục từ dev.8
+
+Mở **Tạm dừng → Lưu mốc**, thoát game rồi mở APK mới và chọn **Cập nhật**. Giữ ứng dụng cũ trên máy. Nếu Android báo khác chữ ký, hãy dừng cài đặt. Gỡ ứng dụng có thể xóa ván chơi.
 
 ## Đồ họa trên Android
 
@@ -24,7 +33,7 @@ Game giảm số lần vẽ lại giao diện, bỏ qua các phần mặt biển
 |---|---|---|
 | ![Đồ họa](media/graphics6.png) | ![Đi bè](media/coffee-ultra.png) | ![Quầy bếp](media/kitchen-ultra.png) |
 
-Chọn **Tạm dừng → Đồ họa → Ultra** để chơi ở độ phân giải gốc với MSAA 4×. Nếu máy chạy chậm, thử **Cao** hoặc **Cân bằng**.
+Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Bạn có thể đổi trong **Tạm dừng → Đồ họa**. Nếu thấy chậm, thử **Hiệu năng**. Chọn **Cao** hoặc **Ultra** nếu muốn hình ảnh sắc nét hơn.
 
 ## Từ quả dừa đầu tiên đến chuyến đi biển
 
@@ -51,7 +60,9 @@ Chọn **Tạm dừng → Đồ họa → Ultra** để chơi ở độ phân gi
 <details>
 <summary>Thông tin bản thử Android và mã kiểm tra</summary>
 
-Bản thử 1.0.0-dev.8 · versionCode 8 · `com.usingbot.acookingdad.dev` · 103.786.541 byte. Ảnh chụp trên giả lập Android 11 và 15 từ các bản thử. Cảnh 3D chạy chậm trên máy ảo đã đo. Chưa xác minh tốc độ trên điện thoại thật.
+Bản thử 1.3.0-dev.27 · versionCode 27 · `com.usingbot.acookingdad.dev` · 115.482.120 byte. Ảnh chụp trên giả lập Android 11 và 15 từ các bản thử trước. Chưa đo tốc độ trên điện thoại ARM64 thật.
 
-SHA-256 `04bda3dbb000e89d6432208ee7d6d121619e9d3aef455609a116e0cb35368bb6`
+[Tải mã SHA-256 của APK dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/SHA256.txt)
+
+`a3b122021c41126092751eed34e9373d41bda5f19424609e4d83b24c1f4daa4c`
 </details>
